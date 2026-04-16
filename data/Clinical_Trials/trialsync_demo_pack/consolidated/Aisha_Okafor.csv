@@ -1,0 +1,9 @@
+source_csv,patient_id,flag_code,flag_description,present,severity,collection_date,hgb_g_dl,anc_k_ul,platelets_k_ul,ast_u_l,alt_u_l,creatinine_mg_dl,total_bilirubin_mg_dl,lab_eligibility_flag,name,age,sex,ethnicity,primary_diagnosis,ecog_score,comorbidities,current_medications,prior_treatments,biomarkers,latest_hgb_g_dl,latest_alt_u_l,latest_creatinine_mg_dl,notes,line_number,therapy_regimen,start_date,end_date,best_response,reason_stopped,disease_code,orphan_registry_id,diagnosis_confirmed_date,genetic_confirmation,phenotype_severity,annual_relapse_count
+contraindications_flags.csv,P-0003,EXCL-ACT-INF,Active uncontrolled infection,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+contraindications_flags.csv,P-0003,EXCL-PREGNANCY,Pregnancy exclusion,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+contraindications_flags.csv,P-0003,WARN-PRIOR-BIOLOGIC,Prior biologic exposure,yes,low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+eligibility_labs.csv,P-0003,,,,,2026-03-25,11.2,2.5,226,22,25,0.9,0.7,meets_thresholds,,,,,,,,,,,,,,,,,,,,,,,,,,
+patient_data.csv,P-0003,,,,,,,,,,,,,,Aisha Okafor,55,Female,Black,NMOSD aquaporin-4 positive,1,autoimmune thyroiditis;migraine,levothyroxine 75mcg qd;topiramate 50mg bid,rituximab maintenance,AQP4-IgG+:positive;MOG-IgG:negative;IL-6:elevated,11.2,25,0.9,Rare disease strong-match candidate for complement blockade trial,,,,,,,,,,,,
+prior_therapy_timeline.csv,P-0003,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,Rituximab,2022-04-01,2024-12-10,partial_response,breakthrough_relapse,,,,,,
+prior_therapy_timeline.csv,P-0003,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,Eculizumab bridge,2025-01-05,2025-11-15,stable_disease,protocol_transition,,,,,,
+rare_disease_profile.csv,P-0003,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,RD-NMOSD,ORDR-NMOSD-00118,2022-03-09,no,moderate,2

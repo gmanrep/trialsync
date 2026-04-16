@@ -1,0 +1,4 @@
+patient_id,flag_code,flag_description,present,severity
+P-0002,EXCL-ADV-CKD,Advanced renal disease,no,none
+P-0002,EXCL-UNSTABLE-HF,Unstable acute heart failure,no,none
+P-0002,WARN-COMORBID-DM,Type 2 diabetes comorbidity,yes,moderate

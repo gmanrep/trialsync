@@ -1,0 +1,20 @@
+relative_path,category,description
+global/rare_disease_taxonomy.csv,global,Rare disease definitions and prevalence
+global/trial_inclusion_rules.csv,global,Trial-level inclusion and biomarker requirements
+global/cohort_enrollment_capacity.csv,global,Enrollment capacity snapshot
+global/enrollment_decision_policy.csv,global,Deterministic enrollment policy tiers
+patients/Maria_Santos/patient_data.csv,patient,Primary intake file consumed by demo runtime
+patients/Maria_Santos/rare_disease_profile.csv,patient,Rare disease registry profile
+patients/Maria_Santos/eligibility_labs.csv,patient,Lab thresholds for eligibility
+patients/Maria_Santos/prior_therapy_timeline.csv,patient,Treatment-line history
+patients/Maria_Santos/contraindications_flags.csv,patient,Exclusion and warning flags
+patients/James_Park/patient_data.csv,patient,Primary intake file consumed by demo runtime
+patients/James_Park/rare_disease_profile.csv,patient,Rare disease registry profile
+patients/James_Park/eligibility_labs.csv,patient,Lab thresholds for eligibility
+patients/James_Park/prior_therapy_timeline.csv,patient,Treatment-line history
+patients/James_Park/contraindications_flags.csv,patient,Exclusion and warning flags
+patients/Aisha_Okafor/patient_data.csv,patient,Primary intake file consumed by demo runtime
+patients/Aisha_Okafor/rare_disease_profile.csv,patient,Rare disease registry profile
+patients/Aisha_Okafor/eligibility_labs.csv,patient,Lab thresholds for eligibility
+patients/Aisha_Okafor/prior_therapy_timeline.csv,patient,Treatment-line history
+patients/Aisha_Okafor/contraindications_flags.csv,patient,Exclusion and warning flags

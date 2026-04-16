@@ -1,0 +1,25 @@
+patient_id,source_csv,flag_code,flag_description,present,severity,collection_date,hgb_g_dl,anc_k_ul,platelets_k_ul,ast_u_l,alt_u_l,creatinine_mg_dl,total_bilirubin_mg_dl,lab_eligibility_flag,name,age,sex,ethnicity,primary_diagnosis,ecog_score,comorbidities,current_medications,prior_treatments,biomarkers,latest_hgb_g_dl,latest_alt_u_l,latest_creatinine_mg_dl,notes,line_number,therapy_regimen,start_date,end_date,best_response,reason_stopped,disease_code,orphan_registry_id,diagnosis_confirmed_date,genetic_confirmation,phenotype_severity,annual_relapse_count
+P-0003,contraindications_flags.csv,EXCL-ACT-INF,Active uncontrolled infection,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0003,contraindications_flags.csv,EXCL-PREGNANCY,Pregnancy exclusion,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0003,contraindications_flags.csv,WARN-PRIOR-BIOLOGIC,Prior biologic exposure,yes,low,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0003,eligibility_labs.csv,,,,,2026-03-25,11.2,2.5,226,22,25,0.9,0.7,meets_thresholds,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0003,patient_data.csv,,,,,,,,,,,,,,Aisha Okafor,55,Female,Black,NMOSD aquaporin-4 positive,1,autoimmune thyroiditis;migraine,levothyroxine 75mcg qd;topiramate 50mg bid,rituximab maintenance,AQP4-IgG+:positive;MOG-IgG:negative;IL-6:elevated,11.2,25,0.9,Rare disease strong-match candidate for complement blockade trial,,,,,,,,,,,,
+P-0003,prior_therapy_timeline.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,Rituximab,2022-04-01,2024-12-10,partial_response,breakthrough_relapse,,,,,,
+P-0003,prior_therapy_timeline.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,Eculizumab bridge,2025-01-05,2025-11-15,stable_disease,protocol_transition,,,,,,
+P-0003,rare_disease_profile.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,RD-NMOSD,ORDR-NMOSD-00118,2022-03-09,no,moderate,2
+P-0002,contraindications_flags.csv,EXCL-ADV-CKD,Advanced renal disease,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0002,contraindications_flags.csv,EXCL-UNSTABLE-HF,Unstable acute heart failure,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0002,contraindications_flags.csv,WARN-COMORBID-DM,Type 2 diabetes comorbidity,yes,moderate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0002,eligibility_labs.csv,,,,,2026-03-25,12.4,2.1,198,29,27,1.2,1.0,meets_thresholds_with_review,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0002,patient_data.csv,,,,,,,,,,,,,,James Park,62,Male,Asian,Transthyretin amyloidosis cardiomyopathy,2,type 2 diabetes;ckd stage 2,carvedilol 25mg bid;metformin 500mg bid,tafamidis baseline therapy,TTR V122I:positive;LVEF:34%;NT-proBNP:elevated,12.4,27,1.2,Rare disease partial-match candidate needing review,,,,,,,,,,,,
+P-0002,prior_therapy_timeline.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,Tafamidis,2023-07-01,2025-01-10,stable_disease,progression,,,,,,
+P-0002,prior_therapy_timeline.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,Supportive heart failure optimization,2025-01-15,2026-03-20,mixed_response,insufficient_improvement,,,,,,
+P-0002,rare_disease_profile.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,RD-ATTR,ORDR-ATTR-00392,2023-06-21,yes,moderate,2
+P-0001,contraindications_flags.csv,EXCL-HEP-FAIL,Severe hepatic failure,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0001,contraindications_flags.csv,EXCL-RENAL,Renal function below threshold,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0001,contraindications_flags.csv,EXCL-ACT-INF,Active uncontrolled infection,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0001,eligibility_labs.csv,,,,,2026-03-25,11.6,2.3,211,35,33,0.8,0.9,meets_thresholds,,,,,,,,,,,,,,,,,,,,,,,,,,
+P-0001,patient_data.csv,,,,,,,,,,,,,,Maria Santos,47,Female,Hispanic,Fusion-positive cholangiocarcinoma,1,hypertension;liver fibrosis,lisinopril 10mg qd;ursodiol 300mg bid,gemcitabine cisplatin first line,FGFR2 fusion:positive;IDH1:negative;PD-L1:intermediate,11.6,33,0.8,Rare disease strong-match enrollment candidate,,,,,,,,,,,,
+P-0001,prior_therapy_timeline.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,Gemcitabine+Cisplatin,2024-10-01,2025-04-15,partial_response,progression,,,,,,
+P-0001,prior_therapy_timeline.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,FGFR inhibitor off-label,2025-05-01,2025-11-20,stable_disease,toxicity_grade2,,,,,,
+P-0001,rare_disease_profile.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,RD-CHOL,ORDR-CHOL-00041,2024-09-12,yes,moderate,1

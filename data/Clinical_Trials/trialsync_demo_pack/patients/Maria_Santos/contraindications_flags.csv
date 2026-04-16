@@ -1,0 +1,4 @@
+patient_id,flag_code,flag_description,present,severity
+P-0001,EXCL-HEP-FAIL,Severe hepatic failure,no,none
+P-0001,EXCL-RENAL,Renal function below threshold,no,none
+P-0001,EXCL-ACT-INF,Active uncontrolled infection,no,none

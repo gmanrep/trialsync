@@ -1,0 +1,9 @@
+source_csv,patient_id,flag_code,flag_description,present,severity,collection_date,hgb_g_dl,anc_k_ul,platelets_k_ul,ast_u_l,alt_u_l,creatinine_mg_dl,total_bilirubin_mg_dl,lab_eligibility_flag,name,age,sex,ethnicity,primary_diagnosis,ecog_score,comorbidities,current_medications,prior_treatments,biomarkers,latest_hgb_g_dl,latest_alt_u_l,latest_creatinine_mg_dl,notes,line_number,therapy_regimen,start_date,end_date,best_response,reason_stopped,disease_code,orphan_registry_id,diagnosis_confirmed_date,genetic_confirmation,phenotype_severity,annual_relapse_count
+contraindications_flags.csv,P-0001,EXCL-HEP-FAIL,Severe hepatic failure,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+contraindications_flags.csv,P-0001,EXCL-RENAL,Renal function below threshold,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+contraindications_flags.csv,P-0001,EXCL-ACT-INF,Active uncontrolled infection,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+eligibility_labs.csv,P-0001,,,,,2026-03-25,11.6,2.3,211,35,33,0.8,0.9,meets_thresholds,,,,,,,,,,,,,,,,,,,,,,,,,,
+patient_data.csv,P-0001,,,,,,,,,,,,,,Maria Santos,47,Female,Hispanic,Fusion-positive cholangiocarcinoma,1,hypertension;liver fibrosis,lisinopril 10mg qd;ursodiol 300mg bid,gemcitabine cisplatin first line,FGFR2 fusion:positive;IDH1:negative;PD-L1:intermediate,11.6,33,0.8,Rare disease strong-match enrollment candidate,,,,,,,,,,,,
+prior_therapy_timeline.csv,P-0001,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,Gemcitabine+Cisplatin,2024-10-01,2025-04-15,partial_response,progression,,,,,,
+prior_therapy_timeline.csv,P-0001,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,FGFR inhibitor off-label,2025-05-01,2025-11-20,stable_disease,toxicity_grade2,,,,,,
+rare_disease_profile.csv,P-0001,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,RD-CHOL,ORDR-CHOL-00041,2024-09-12,yes,moderate,1

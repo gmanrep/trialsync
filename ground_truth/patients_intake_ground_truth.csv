@@ -1,0 +1,4 @@
+patient_name,primary_diagnosis,ecog_score,biomarkers,comorbidities
+Maria Santos,Metastatic cholangiocarcinoma,1,FGFR2 fusion,Hypertension
+James Park,Transthyretin amyloidosis cardiomyopathy,2,TTR V122I,CKD stage 2
+Aisha Okafor,NMOSD aquaporin-4 positive,1,AQP4-IgG+,Autoimmune thyroiditis

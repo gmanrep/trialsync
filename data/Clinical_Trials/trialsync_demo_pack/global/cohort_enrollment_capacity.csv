@@ -1,0 +1,4 @@
+trial_id,site_region,current_enrollment,target_enrollment,open_slots,last_updated_utc
+RARE-CHOL-2026-001,US-West,18,60,42,2026-04-01T16:30:00Z
+RARE-ATTR-2026-002,US-Northeast,29,80,51,2026-04-01T16:30:00Z
+RARE-NMOSD-2026-003,EU-Central,22,70,48,2026-04-01T16:30:00Z

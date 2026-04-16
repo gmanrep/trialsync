@@ -1,0 +1,4 @@
+trial_id,trial_name,target_disease_code,phase,status,key_inclusion,biomarker_required,ecog_max
+RARE-CHOL-2026-001,FGFR2 inhibitor for cholangiocarcinoma,RD-CHOL,II,recruiting,Histologically confirmed cholangiocarcinoma,FGFR2 fusion,2
+RARE-ATTR-2026-002,TTR silencing therapy for ATTR-CM,RD-ATTR,III,recruiting,Symptomatic ATTR cardiomyopathy,TTR V122I,3
+RARE-NMOSD-2026-003,Complement blockade for NMOSD,RD-NMOSD,III,recruiting,NMOSD with at least 1 relapse in 12 months,AQP4-IgG+,2

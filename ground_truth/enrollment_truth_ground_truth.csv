@@ -1,0 +1,4 @@
+patient_name,trial_id,trial_name,tier,score,enrollment_decision,reason
+Maria Santos,RARE-CHOL-2026-001,FGFR2 inhibitor for cholangiocarcinoma,STRONG_MATCH,0.93,ENROLL,FGFR2-positive profile aligns with protocol.
+James Park,RARE-ATTR-2026-002,TTR silencing therapy for ATTR-CM,PARTIAL_MATCH,0.71,ENROLL_WITH_REVIEW,Comorbid CKD requires investigator review.
+Aisha Okafor,RARE-NMOSD-2026-003,Complement blockade for NMOSD,STRONG_MATCH,0.90,ENROLL,AQP4-IgG positive NMOSD matches inclusion criteria.

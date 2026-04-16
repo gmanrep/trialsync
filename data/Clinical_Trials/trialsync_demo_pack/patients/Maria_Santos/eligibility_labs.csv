@@ -1,0 +1,2 @@
+patient_id,collection_date,hgb_g_dl,anc_k_ul,platelets_k_ul,ast_u_l,alt_u_l,creatinine_mg_dl,total_bilirubin_mg_dl,lab_eligibility_flag
+P-0001,2026-03-25,11.6,2.3,211,35,33,0.8,0.9,meets_thresholds

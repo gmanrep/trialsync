@@ -1,0 +1,3 @@
+patient_id,line_number,therapy_regimen,start_date,end_date,best_response,reason_stopped
+P-0003,1,Rituximab,2022-04-01,2024-12-10,partial_response,breakthrough_relapse
+P-0003,2,Eculizumab bridge,2025-01-05,2025-11-15,stable_disease,protocol_transition

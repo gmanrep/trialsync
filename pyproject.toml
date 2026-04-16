@@ -1,0 +1,23 @@
+[project]
+name = "trialsync-deepagents-example"
+version = "0.1.0"
+description = "TrialSync autonomous clinical trial lifecycle demo using DeepAgents"
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents>=0.3.5,<0.4.0",
+    "langchain-openai>=0.3.0",
+    "langchain-core>=0.3.0",
+    "box-ai-agents-toolkit>=0.1.5",
+    "box-sdk-gen>=1.17.0",
+    "pydantic-settings>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.0",
+    "rich>=14.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=73.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["trialsync_agent"]

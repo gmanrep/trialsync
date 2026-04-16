@@ -1,0 +1,5 @@
+tier,min_score,enrollment_decision,review_required,notes
+STRONG_MATCH,0.85,ENROLL,no,Direct enrollment allowed
+PARTIAL_MATCH,0.60,ENROLL_WITH_REVIEW,yes,Investigator review required
+UNLIKELY_MATCH,0.40,DO_NOT_ENROLL,no,Does not meet expected criteria
+EXCLUDED,0.00,DO_NOT_ENROLL,no,Fails inclusion or meets exclusion criteria

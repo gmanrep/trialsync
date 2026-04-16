@@ -1,0 +1,2 @@
+patient_id,disease_code,orphan_registry_id,diagnosis_confirmed_date,genetic_confirmation,phenotype_severity,annual_relapse_count
+P-0001,RD-CHOL,ORDR-CHOL-00041,2024-09-12,yes,moderate,1

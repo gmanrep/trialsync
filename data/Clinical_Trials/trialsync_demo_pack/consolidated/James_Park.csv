@@ -1,0 +1,9 @@
+source_csv,patient_id,flag_code,flag_description,present,severity,collection_date,hgb_g_dl,anc_k_ul,platelets_k_ul,ast_u_l,alt_u_l,creatinine_mg_dl,total_bilirubin_mg_dl,lab_eligibility_flag,name,age,sex,ethnicity,primary_diagnosis,ecog_score,comorbidities,current_medications,prior_treatments,biomarkers,latest_hgb_g_dl,latest_alt_u_l,latest_creatinine_mg_dl,notes,line_number,therapy_regimen,start_date,end_date,best_response,reason_stopped,disease_code,orphan_registry_id,diagnosis_confirmed_date,genetic_confirmation,phenotype_severity,annual_relapse_count
+contraindications_flags.csv,P-0002,EXCL-ADV-CKD,Advanced renal disease,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+contraindications_flags.csv,P-0002,EXCL-UNSTABLE-HF,Unstable acute heart failure,no,none,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+contraindications_flags.csv,P-0002,WARN-COMORBID-DM,Type 2 diabetes comorbidity,yes,moderate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+eligibility_labs.csv,P-0002,,,,,2026-03-25,12.4,2.1,198,29,27,1.2,1.0,meets_thresholds_with_review,,,,,,,,,,,,,,,,,,,,,,,,,,
+patient_data.csv,P-0002,,,,,,,,,,,,,,James Park,62,Male,Asian,Transthyretin amyloidosis cardiomyopathy,2,type 2 diabetes;ckd stage 2,carvedilol 25mg bid;metformin 500mg bid,tafamidis baseline therapy,TTR V122I:positive;LVEF:34%;NT-proBNP:elevated,12.4,27,1.2,Rare disease partial-match candidate needing review,,,,,,,,,,,,
+prior_therapy_timeline.csv,P-0002,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,Tafamidis,2023-07-01,2025-01-10,stable_disease,progression,,,,,,
+prior_therapy_timeline.csv,P-0002,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,Supportive heart failure optimization,2025-01-15,2026-03-20,mixed_response,insufficient_improvement,,,,,,
+rare_disease_profile.csv,P-0002,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,RD-ATTR,ORDR-ATTR-00392,2023-06-21,yes,moderate,2

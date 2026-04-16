@@ -1,0 +1,2 @@
+patient_id,name,age,sex,ethnicity,primary_diagnosis,ecog_score,comorbidities,current_medications,prior_treatments,biomarkers,latest_hgb_g_dl,latest_alt_u_l,latest_creatinine_mg_dl,notes
+P-0002,James Park,62,Male,Asian,Transthyretin amyloidosis cardiomyopathy,2,type 2 diabetes;ckd stage 2,carvedilol 25mg bid;metformin 500mg bid,tafamidis baseline therapy,TTR V122I:positive;LVEF:34%;NT-proBNP:elevated,12.4,27,1.2,Rare disease partial-match candidate needing review

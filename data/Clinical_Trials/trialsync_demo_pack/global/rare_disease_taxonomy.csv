@@ -1,0 +1,4 @@
+disease_code,disease_name,disease_family,estimated_prevalence_per_100k,canonical_biomarkers,orphan_status
+RD-CHOL,Fusion-positive cholangiocarcinoma,Hepatobiliary malignancy,1.2,FGFR2 fusion;IDH1 mutation,orphan
+RD-ATTR,Transthyretin amyloidosis cardiomyopathy,Cardiomyopathy,5.7,TTR V122I;NT-proBNP elevated,orphan
+RD-NMOSD,NMOSD aquaporin-4 positive,Neuroimmunology,1.0,AQP4-IgG+,orphan

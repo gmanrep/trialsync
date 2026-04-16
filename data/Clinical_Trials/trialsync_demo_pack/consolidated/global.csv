@@ -1,0 +1,14 @@
+source_csv,trial_id,site_region,current_enrollment,target_enrollment,open_slots,last_updated_utc,tier,min_score,enrollment_decision,review_required,notes,disease_code,disease_name,disease_family,estimated_prevalence_per_100k,canonical_biomarkers,orphan_status,trial_name,target_disease_code,phase,status,key_inclusion,biomarker_required,ecog_max
+cohort_enrollment_capacity.csv,RARE-CHOL-2026-001,US-West,18,60,42,2026-04-01T16:30:00Z,,,,,,,,,,,,,,,,,,
+cohort_enrollment_capacity.csv,RARE-ATTR-2026-002,US-Northeast,29,80,51,2026-04-01T16:30:00Z,,,,,,,,,,,,,,,,,,
+cohort_enrollment_capacity.csv,RARE-NMOSD-2026-003,EU-Central,22,70,48,2026-04-01T16:30:00Z,,,,,,,,,,,,,,,,,,
+enrollment_decision_policy.csv,,,,,,,STRONG_MATCH,0.85,ENROLL,no,Direct enrollment allowed,,,,,,,,,,,,,
+enrollment_decision_policy.csv,,,,,,,PARTIAL_MATCH,0.60,ENROLL_WITH_REVIEW,yes,Investigator review required,,,,,,,,,,,,,
+enrollment_decision_policy.csv,,,,,,,UNLIKELY_MATCH,0.40,DO_NOT_ENROLL,no,Does not meet expected criteria,,,,,,,,,,,,,
+enrollment_decision_policy.csv,,,,,,,EXCLUDED,0.00,DO_NOT_ENROLL,no,Fails inclusion or meets exclusion criteria,,,,,,,,,,,,,
+rare_disease_taxonomy.csv,,,,,,,,,,,,RD-CHOL,Fusion-positive cholangiocarcinoma,Hepatobiliary malignancy,1.2,FGFR2 fusion;IDH1 mutation,orphan,,,,,,,
+rare_disease_taxonomy.csv,,,,,,,,,,,,RD-ATTR,Transthyretin amyloidosis cardiomyopathy,Cardiomyopathy,5.7,TTR V122I;NT-proBNP elevated,orphan,,,,,,,
+rare_disease_taxonomy.csv,,,,,,,,,,,,RD-NMOSD,NMOSD aquaporin-4 positive,Neuroimmunology,1.0,AQP4-IgG+,orphan,,,,,,,
+trial_inclusion_rules.csv,RARE-CHOL-2026-001,,,,,,,,,,,,,,,,,FGFR2 inhibitor for cholangiocarcinoma,RD-CHOL,II,recruiting,Histologically confirmed cholangiocarcinoma,FGFR2 fusion,2
+trial_inclusion_rules.csv,RARE-ATTR-2026-002,,,,,,,,,,,,,,,,,TTR silencing therapy for ATTR-CM,RD-ATTR,III,recruiting,Symptomatic ATTR cardiomyopathy,TTR V122I,3
+trial_inclusion_rules.csv,RARE-NMOSD-2026-003,,,,,,,,,,,,,,,,,Complement blockade for NMOSD,RD-NMOSD,III,recruiting,NMOSD with at least 1 relapse in 12 months,AQP4-IgG+,2

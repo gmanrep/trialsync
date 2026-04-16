@@ -1,0 +1,4 @@
+patient_id,flag_code,flag_description,present,severity
+P-0003,EXCL-ACT-INF,Active uncontrolled infection,no,none
+P-0003,EXCL-PREGNANCY,Pregnancy exclusion,no,none
+P-0003,WARN-PRIOR-BIOLOGIC,Prior biologic exposure,yes,low

@@ -1,0 +1,2 @@
+patient_id,name,age,sex,ethnicity,primary_diagnosis,ecog_score,comorbidities,current_medications,prior_treatments,biomarkers,latest_hgb_g_dl,latest_alt_u_l,latest_creatinine_mg_dl,notes
+P-0001,Maria Santos,47,Female,Hispanic,Fusion-positive cholangiocarcinoma,1,hypertension;liver fibrosis,lisinopril 10mg qd;ursodiol 300mg bid,gemcitabine cisplatin first line,FGFR2 fusion:positive;IDH1:negative;PD-L1:intermediate,11.6,33,0.8,Rare disease strong-match enrollment candidate

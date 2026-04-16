@@ -1,0 +1,2 @@
+patient_id,disease_code,orphan_registry_id,diagnosis_confirmed_date,genetic_confirmation,phenotype_severity,annual_relapse_count
+P-0003,RD-NMOSD,ORDR-NMOSD-00118,2022-03-09,no,moderate,2
